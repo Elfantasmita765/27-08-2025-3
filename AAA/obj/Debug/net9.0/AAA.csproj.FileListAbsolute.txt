@@ -1,0 +1,15 @@
+C:\Users\PC\Desktop\27-08-2025-3\AAA\obj\Debug\net9.0\AAA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\27-08-2025-3\AAA\obj\Debug\net9.0\AAA.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\27-08-2025-3\AAA\obj\Debug\net9.0\AAA.AssemblyInfo.cs
+C:\Users\PC\Desktop\27-08-2025-3\AAA\obj\Debug\net9.0\AAA.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\27-08-2025-3\AAA\obj\Debug\net9.0\AAA.sourcelink.json
+C:\Users\PC\Desktop\27-08-2025-3\AAA\bin\Debug\net9.0\AAA.exe
+C:\Users\PC\Desktop\27-08-2025-3\AAA\bin\Debug\net9.0\AAA.deps.json
+C:\Users\PC\Desktop\27-08-2025-3\AAA\bin\Debug\net9.0\AAA.runtimeconfig.json
+C:\Users\PC\Desktop\27-08-2025-3\AAA\bin\Debug\net9.0\AAA.dll
+C:\Users\PC\Desktop\27-08-2025-3\AAA\bin\Debug\net9.0\AAA.pdb
+C:\Users\PC\Desktop\27-08-2025-3\AAA\obj\Debug\net9.0\AAA.dll
+C:\Users\PC\Desktop\27-08-2025-3\AAA\obj\Debug\net9.0\refint\AAA.dll
+C:\Users\PC\Desktop\27-08-2025-3\AAA\obj\Debug\net9.0\AAA.pdb
+C:\Users\PC\Desktop\27-08-2025-3\AAA\obj\Debug\net9.0\AAA.genruntimeconfig.cache
+C:\Users\PC\Desktop\27-08-2025-3\AAA\obj\Debug\net9.0\ref\AAA.dll
